@@ -17,3 +17,7 @@ home.${BASE_DOMAIN}:8444 {
 		header_down -X-Frame-Options
 	}
 }
+
+drive.${BASE_DOMAIN}:8444 {
+	reverse_proxy ${NAS_TAILSCALE_IP}:10002
+}
