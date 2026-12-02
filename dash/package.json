@@ -1,0 +1,13 @@
+{
+  "name": "dash",
+  "private": true,
+  "description": "Страница запуска домашних сервисов (Cloudflare Workers, статика)",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "node build.mjs && wrangler deploy",
+    "dev": "node build.mjs && wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "4.136.2"
+  }
+}
